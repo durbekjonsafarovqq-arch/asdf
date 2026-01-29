@@ -1,0 +1,8 @@
+{
+  "name": "STUDIO PRO",
+  "description": "Professional AI Suite powered by Gemini. Features high-end chat, image generation, and creative tools with a premium dark interface.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
